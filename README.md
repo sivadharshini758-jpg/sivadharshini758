@@ -1,6 +1,6 @@
 👋 Hey! I'm Sivadharshini S
 
-💻 Full-Stack Developer | ☕ Java | 🐍 Python | 🌐 Web Development
+💻 Full-Stack Developer | C | Java | Python | Web Development
 
 «🚀 Building. Learning. Growing.
 Turning real-world problems into practical software solutions.»
@@ -11,10 +11,11 @@ Turning real-world problems into practical software solutions.»
 
 I'm a passionate Full-Stack Developer with hands-on experience gained through multiple internships and real-world development projects.
 
-I enjoy building applications from frontend to backend and continuously improving my programming and problem-solving skills.
+I enjoy building applications from frontend to backend and continuously improving my programming, problem-solving, and software development skills.
 
 💻 My Core Skills
 
+🔹 C Programming
 ☕ Java
 🐍 Python
 🌐 HTML5
@@ -22,6 +23,7 @@ I enjoy building applications from frontend to backend and continuously improvin
 🔧 Git & GitHub
 🧾 Invoice & Billing Applications
 💻 Full-Stack Development
+🧩 Problem Solving & Debugging
 
 ---
 
@@ -32,13 +34,14 @@ I enjoy building applications from frontend to backend and continuously improvin
 I've completed multiple internships, gaining practical exposure to:
 
 - 💻 Software & Web Development
+- 🔹 C Programming
 - ☕ Java Development
 - 🐍 Python Development
 - 🌐 Frontend Development
 - 🔧 Git & Version Control
 - 🧩 Debugging & Problem Solving
-- 👥 Working with development teams
-- 🚀 Building real-world applications
+- 👥 Working with Development Teams
+- 🚀 Building Real-World Applications
 
 «Each internship helped me strengthen my technical skills, understand professional development workflows, and gain practical experience beyond academic projects.»
 
@@ -62,22 +65,24 @@ A practical application designed to simplify invoice and billing operations.
 
 🛠️ Technologies
 
-"Java" "Python" "HTML5" "CSS3"
+"C" "Java" "Python" "HTML5" "CSS3"
 
 ---
 
 🧠 What I Bring
 
 💻 Full-Stack Development
-        ↓
+↓
+🔹 C Programming
+↓
 ☕ Java + 🐍 Python
-        ↓
+↓
 🌐 Web Development
-        ↓
+↓
 🧩 Problem Solving
-        ↓
+↓
 🚀 Real-World Projects
-        ↓
+↓
 📈 Continuous Learning
 
 ---
@@ -86,7 +91,7 @@ A practical application designed to simplify invoice and billing operations.
 
 🔭 Building Full-Stack Projects
 
-🌱 Improving my Java & Python skills
+🌱 Improving my C, Java & Python skills
 
 🧾 Developing Business & Billing Applications
 
@@ -108,7 +113,6 @@ A practical application designed to simplify invoice and billing operations.
 
 💼 LinkedIn: "https://www.linkedin.com/in/sivadharshini-rajan-234015316?utm_source=share_via&utm_content=profile&utm_medium=member_android"
 
-
 ---
 
 💫 Thanks for visiting!
@@ -116,3 +120,4 @@ A practical application designed to simplify invoice and billing operations.
 «Code with purpose. Learn continuously. Build something meaningful. 🚀»
 
 ⭐ Feel free to explore my repositories!
+
