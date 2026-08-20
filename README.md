@@ -1,6 +1,6 @@
 👋 Hey! I'm Sivadharshini S
 
-💻 Full-Stack Developer | C | Java | Python | Web Development
+💻 Full-Stack Developer | C | Java  | Web Development
 
 «🚀 Building. Learning. Growing.
 Turning real-world problems into practical software solutions.»
@@ -17,7 +17,6 @@ I enjoy building applications from frontend to backend and continuously improvin
 
 🔹 C Programming
 ☕ Java
-🐍 Python
 🌐 HTML5
 🎨 CSS3
 🔧 Git & GitHub
@@ -36,7 +35,6 @@ I've completed multiple internships, gaining practical exposure to:
 - 💻 Software & Web Development
 - 🔹 C Programming
 - ☕ Java Development
-- 🐍 Python Development
 - 🌐 Frontend Development
 - 🔧 Git & Version Control
 - 🧩 Debugging & Problem Solving
@@ -65,7 +63,7 @@ A practical application designed to simplify invoice and billing operations.
 
 🛠️ Technologies
 
-"C" "Java" "Python" "HTML5" "CSS3"
+"C" "Java"  "HTML5" "CSS3"
 
 ---
 
@@ -75,7 +73,7 @@ A practical application designed to simplify invoice and billing operations.
 ↓
 🔹 C Programming
 ↓
-☕ Java + 🐍 Python
+☕ Java 
 ↓
 🌐 Web Development
 ↓
@@ -91,7 +89,7 @@ A practical application designed to simplify invoice and billing operations.
 
 🔭 Building Full-Stack Projects
 
-🌱 Improving my C, Java & Python skills
+🌱 Improving my C, Java  skills
 
 🧾 Developing Business & Billing Applications
 
